@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. James Wilson | Premium Dentistry NYC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                Dr. James Wilson
+                <span class="logo-specialty">DDS</span>
+            </a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="btn btn-outline btn-small">(212) 555-0123</a>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">Dr. Wilson</div>
+            <button class="mobile-menu-close" id="mobileMenuClose">✕</button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#services" class="mobile-nav-link">Services</a></li>
+            <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-footer">
+            <a href="#" class="btn btn-primary btn-block">Book Appointment</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Premium Dentistry in Manhattan</span>
+                <h1 class="hero-title">
+                    Exceptional Care<br>
+                    <span>Beyond Your Expectations</span>
+                </h1>
+                <p class="hero-description">
+                    Dr. James Wilson provides the highest standard of dental care in a luxury environment. 
+                    Advanced technology meets personalized attention.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">Schedule Consultation</a>
+                    <a href="#services" class="btn btn-outline">View Services</a>
+                </div>
+                <div class="hero-badges">
+                    <div class="badge-item">
+                        <i class="fas fa-award"></i>
+                        <span>15+ Years</span>
+                    </div>
+                    <div class="badge-item">
+                        <i class="fas fa-university"></i>
+                        <span>NYU Graduate</span>
+                    </div>
+                    <div class="badge-item">
+                        <i class="fas fa-star"></i>
+                        <span>5-Star Rated</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-arrow-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dr. James Wilson" class="about-img">
+                    <div class="experience-card">
+                        <span class="experience-years">15+</span>
+                        <span class="experience-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">About Me</span>
+                    <h2 class="section-title">Dr. James Wilson, DDS</h2>
+                    <p class="about-text">
+                        Graduated with honors from NYU College of Dentistry. Completed residency at Mount Sinai Hospital. 
+                        Dedicated to continuing education and staying at the forefront of dental technology.
+                    </p>
+                    
+                    <div class="credentials">
+                        <div class="credential">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Education</h4>
+                                <p>NYU College of Dentistry</p>
+                            </div>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Certifications</h4>
+                                <p>American Dental Association</p>
+                            </div>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Specialty</h4>
+                                <p>Cosmetic & Restorative</p>
+                            </div>
+                        </div>
+                        <div class="credential">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <h4>Languages</h4>
+                                <p>English, Spanish</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="2500">0</span>
+                            <span class="stat-label">Happy Patients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="15">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="98">0</span>
+                            <span class="stat-label">Success Rate %</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Premium Treatments</span>
+                <h2 class="section-title">Services & Pricing</h2>
+                <p class="section-description">Transparent pricing, exceptional quality. Insurance accepted.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3>Teeth Whitening</h3>
+                    <div class="service-price">$650 <small>/ session</small></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Professional grade</li>
+                        <li><i class="fas fa-check"></i> 8 shades whiter</li>
+                        <li><i class="fas fa-check"></i> 1 hour procedure</li>
+                        <li><i class="fas fa-check"></i> Lasts 12+ months</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Book Now</a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card popular">
+                    <div class="service-tag">Most Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Dental Implants</h3>
+                    <div class="service-price">$3,500 <small>/ implant</small></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Titanium post</li>
+                        <li><i class="fas fa-check"></i> Porcelain crown</li>
+                        <li><i class="fas fa-check"></i> Lifetime warranty</li>
+                        <li><i class="fas fa-check"></i> Payment plans</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">Book Now</a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brush"></i>
+                    </div>
+                    <h3>Root Canal</h3>
+                    <div class="service-price">$1,200 <small>/ tooth</small></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Pain-free procedure</li>
+                        <li><i class="fas fa-check"></i> Sedation available</li>
+                        <li><i class="fas fa-check"></i> Same-day crown</li>
+                        <li><i class="fas fa-check"></i> Guaranteed</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Book Now</a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Veneers</h3>
+                    <div class="service-price">$1,800 <small>/ tooth</small></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Porcelain</li>
+                        <li><i class="fas fa-check"></i> Custom shade</li>
+                        <li><i class="fas fa-check"></i> Stain resistant</li>
+                        <li><i class="fas fa-check"></i> 10-15 year lifespan</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Book Now</a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-teeth"></i>
+                    </div>
+                    <h3>Clear Aligners</h3>
+                    <div class="service-price">$4,200 <small>/ treatment</small></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Invisible</li>
+                        <li><i class="fas fa-check"></i> Removable</li>
+                        <li><i class="fas fa-check"></i> 6-18 months</li>
+                        <li><i class="fas fa-check"></i> Free consultation</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Book Now</a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Checkup & Cleaning</h3>
+                    <div class="service-price">$200 <small>/ visit</small></div>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> X-rays included</li>
+                        <li><i class="fas fa-check"></i> Deep cleaning</li>
+                        <li><i class="fas fa-check"></i> Oral cancer screening</li>
+                        <li><i class="fas fa-check"></i> 2x per year</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Book Now</a>
+                </div>
+            </div>
+
+            <div class="insurance-info">
+                <p>We accept most major insurance plans</p>
+                <div class="insurance-logos">
+                    <span>Aetna</span>
+                    <span>Cigna</span>
+                    <span>Delta Dental</span>
+                    <span>MetLife</span>
+                    <span>UnitedHealthcare</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Patient Gallery</h2>
+                <p class="section-description">Real results from real patients</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Smile makeover">
+                    <div class="gallery-overlay">
+                        <h4>Smile Makeover</h4>
+                        <p>Veneers + Whitening</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dental implants">
+                    <div class="gallery-overlay">
+                        <h4>Full Mouth Reconstruction</h4>
+                        <p>Implants & Crowns</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1588776814546-ec3b8a7437bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Orthodontics">
+                    <div class="gallery-overlay">
+                        <h4>Invisalign Treatment</h4>
+                        <p>Before & After</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cosmetic dentistry">
+                    <div class="gallery-overlay">
+                        <h4>Cosmetic Bonding</h4>
+                        <p>Composite Resin</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-subtitle">Visit Us</span>
+                    <h2 class="section-title">Contact & Location</h2>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Manhattan Office</h4>
+                                <p>45 Central Park South<br>New York, NY 10019</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+12125550123">(212) 555-0123</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@drwilson.nyc">info@drwilson.nyc</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Office Hours</h4>
+                                <p>Mon-Fri: 9am - 6pm<br>Sat: 10am - 3pm<br>Sun: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="emergency-note">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <p><strong>Emergency?</strong> Same-day appointments available. Call now.</p>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.899787652442!2d-73.98267468437806!3d40.76809097932597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258f9c7b3b7b7%3A0x7c3b9b7c3b9b7c3!2sCentral%20Park%20South%2C%20New%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    
+                    <div class="booking-card">
+                        <h3>Book Your Visit</h3>
+                        <form id="bookingForm" class="booking-form">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Email Address" required>
+                            <input type="tel" placeholder="Phone Number" required>
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option>Teeth Whitening</option>
+                                <option>Dental Implants</option>
+                                <option>Root Canal</option>
+                                <option>Veneers</option>
+                                <option>Checkup & Cleaning</option>
+                            </select>
+                            <button type="submit" class="btn btn-primary btn-block">Request Appointment</button>
+                        </form>
+                        <p class="form-note">We'll confirm within 2 hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3 class="footer-logo">Dr. James Wilson <span>DDS</span></h3>
+                    <p>Excellence in dentistry with a personal touch. Advanced care in the heart of Manhattan.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Teeth Whitening</a></li>
+                        <li><a href="#">Dental Implants</a></li>
+                        <li><a href="#">Root Canal</a></li>
+                        <li><a href="#">Veneers</a></li>
+                        <li><a href="#">Clear Aligners</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> (212) 555-0123</p>
+                    <p><i class="fas fa-envelope"></i> info@drwilson.nyc</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 45 Central Park S, NY</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Dr. James Wilson DDS. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
